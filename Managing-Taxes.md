@@ -29,4 +29,12 @@ Navigate to `Locations / Taxes :: Tax Rates`  in the Zen Cart admin interface an
 
 ![image](https://github.com/user-attachments/assets/cb12fc28-a09a-47e6-a527-54568a15525c)
 
+## Configure Local Sales Taxes
+Local sales tax can be configured in many different ways. In most US locations these are done by county and city. Local sales tax will be added to the
+state sales tax on the order. Customers (and the store) will be able to see the sales tax charged for their order.
+
+Navigate to `Locations / Taxes :: Local Sales Taxes` in the Zen Cart admin.  Shown below are a couple of examples:
+
+![image](https://github.com/user-attachments/assets/f36246b7-bfc2-46b6-a5b8-b9abdb527488)
+
 
