@@ -20,12 +20,13 @@ navigating to `Locations / Taxes :: Zones Definitions` in the Zen Cart admin int
 ![image](https://github.com/user-attachments/assets/7a40dca4-6bb2-4f55-acd1-415bae7276e7)
 
 ### Add a Location to the State
-From the State/Zone definition added above, click the associated "Details" button. You'll initially see a listing of locations for the selected state/zone.  Click the "Insert" button at the bottom of the listing to view the location-entry form.  Choose the "Country" and "Zone" (state) and press the "Insert" button from that form.
+From the State/Zone definition added above, click the associated "Details" button. You'll initially see a listing of locations for the selected state/zone.  Click the "Insert" button at the bottom of the listing to view the location-entry form.  Choose the "Country" and "Zone" (state) and click the "Insert" button from that form.
 
 ![image](https://github.com/user-attachments/assets/351104fb-1a0e-4958-a32a-b7ce3c463c81)
 
 ### Add the Base Tax for the State
-Navigate to `Locations / Taxes :: Tax Rates`  in the Zen Cart admin interface and press the "Insert" button at the bottom of the listing. Supply the state's base tax rate and a description (which will appear on an order's invoice):
+Navigate to `Locations / Taxes :: Tax Rates`  in the Zen Cart admin interface and press the "Insert" button at the bottom of the listing. Supply the state's base tax rate and a description, then click the "Insert" button from that form.
 
+![image](https://github.com/user-attachments/assets/cb12fc28-a09a-47e6-a527-54568a15525c)
 
 
