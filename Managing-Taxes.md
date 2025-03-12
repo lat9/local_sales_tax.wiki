@@ -12,3 +12,12 @@ admin interface you can check and change these configuration settings. The setti
 Tax rates can be defined for any number of zones. Each Zone can contain any number of geographical locations. Tax Zones are configured by
 navigating to `Locations / Taxes :: Zones Definitions` in the Zen Cart admin interface:
 
+![image](https://github.com/user-attachments/assets/79efa0f8-7fe4-4b19-92da-3f009dc4ea2e)
+
+### Add a State (Zone Definition)
+ Click the "Insert" button from the Zone Definitions listing above to add a new state/zone:
+
+![image](https://github.com/user-attachments/assets/7a40dca4-6bb2-4f55-acd1-415bae7276e7)
+
+### Add a Location to the State
+From the State/Zone definition added above, click the associated "Details" button. You'll initially see a listing of locations for the selected state/zone.  Click the "Insert" button at the bottom of the listing to view the location-entry form:
