@@ -24,3 +24,8 @@ From the State/Zone definition added above, click the associated "Details" butto
 
 ![image](https://github.com/user-attachments/assets/351104fb-1a0e-4958-a32a-b7ce3c463c81)
 
+### Add the Base Tax for the State
+Navigate to `Locations / Taxes :: Tax Rates`  in the Zen Cart admin interface and press the "Insert" button at the bottom of the listing. Supply the state's base tax rate and a description (which will appear on an order's invoice):
+
+
+
