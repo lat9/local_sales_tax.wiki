@@ -20,4 +20,7 @@ navigating to `Locations / Taxes :: Zones Definitions` in the Zen Cart admin int
 ![image](https://github.com/user-attachments/assets/7a40dca4-6bb2-4f55-acd1-415bae7276e7)
 
 ### Add a Location to the State
-From the State/Zone definition added above, click the associated "Details" button. You'll initially see a listing of locations for the selected state/zone.  Click the "Insert" button at the bottom of the listing to view the location-entry form:
+From the State/Zone definition added above, click the associated "Details" button. You'll initially see a listing of locations for the selected state/zone.  Click the "Insert" button at the bottom of the listing to view the location-entry form.  Choose the "Country" and "Zone" (state) and press the "Insert" button from that form.
+
+![image](https://github.com/user-attachments/assets/351104fb-1a0e-4958-a32a-b7ce3c463c81)
+
